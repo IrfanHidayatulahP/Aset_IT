@@ -1,9 +1,1 @@
-1. Install dependensi
-
-```bash
-composer install
-
-### 1. Install dependensi
-
-```bash
-composer install
+Belum sempat Cek fungsi delete, terakhir memperbaiki error gagal update
